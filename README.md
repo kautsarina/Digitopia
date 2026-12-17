@@ -1,6 +1,4 @@
-Number Quest - UAS Pemrograman Berorientasi Objek
-
-Game tebak angka berbasis Python Tkinter dengan tiga level: Easy, Medium, dan Hard.
+Digitopia 
 
 Fitur
 - Pilihan level dan rentang angka berbeda.
@@ -11,12 +9,8 @@ Fitur
 - Leaderboard 10 skor tertinggi yang disimpan ke JSON.
 - Halaman Home, Level, Gameplay, Victory, Game Over, dan Leaderboard.
 
-Persyaratan
-- Python 3.9 atau lebih baru.
-- Tkinter (umumnya sudah termasuk pada instalasi Python Windows).
-
 Cara menjalankan
-1. Ekstrak folder `NumberQuest`.
+1. Ekstrak folder `Digitopia`.
 2. Buka folder tersebut di VS Code.
 3. Buka terminal pada folder utama (folder yang berisi `main.py`).
 4. Jalankan:
