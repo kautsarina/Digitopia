@@ -37,10 +37,10 @@ Cara Bermain Digitopia
   
 Penerapan OOP
 1. Encapsulation:
-  - Public: `level`
-  - Protected: `_attempt_count`, `_attempts_left`, `_guess_history`
-  - Private: `__secret_number`, `__score`, `__status`
-  - Getter digunakan untuk membaca data internal.
+   - Public: `level`
+   - Protected: `_attempt_count`, `_attempts_left`, `_guess_history`
+   - Private: `__secret_number`, `__score`, `__status`
+   - Getter digunakan untuk membaca data internal.
 2. Inheritance: `EasyLevel`, `MediumLevel`, dan `HardLevel` mewarisi `GameSession`.
 3. Polymorphism: setiap kelas level melakukan overriding method `calculate_score()`.
 
