@@ -11,14 +11,9 @@ Fitur
 
 Cara menjalankan
 1. Ekstrak folder `Digitopia`.
-2. Buka folder tersebut di VS Code.
-3. Buka terminal pada folder utama (folder yang berisi `main.py`).
-4. Jalankan:
-
-   ```bash
-   python main.py
-   ```
-
+2. Buka folder Digitopia di VS Code.
+3. jalankan file main.py
+  
 Penerapan OOP
 - Encapsulation:
   - Public: `level`
