@@ -1,13 +1,13 @@
 Digitopia 
 
 Fitur
-- Pilihan level dan rentang angka berbeda.
-- Petunjuk Too Low dan Too High.
-- Batas kesempatan per level.
-- Perhitungan skor.
-- Riwayat tebakan.
-- Leaderboard 10 skor tertinggi yang disimpan ke JSON.
-- Halaman Home, Level, Gameplay, Victory, Game Over, dan Leaderboard.
+1. Pilihan level dan rentang angka berbeda.
+2. Petunjuk Too Low dan Too High.
+3. Batas kesempatan per level.
+4. Perhitungan skor.
+5. Riwayat tebakan.
+6. Leaderboard 10 skor tertinggi yang disimpan ke JSON.
+7. Halaman Home, Level, Gameplay, Victory, Game Over, dan Leaderboard.
 
 Cara menjalankan
 1. Ekstrak folder `Digitopia`.
@@ -36,11 +36,11 @@ Cara Bermain Digitopia
 13. Setelah permainan selesai, pemain dapat memilih Main Lagi untuk kembali ke pemilihan tingkat kesulitan atau Menu Utama untuk kembali ke halaman awal.
   
 Penerapan OOP
-- Encapsulation:
+1. Encapsulation:
   - Public: `level`
   - Protected: `_attempt_count`, `_attempts_left`, `_guess_history`
   - Private: `__secret_number`, `__score`, `__status`
   - Getter digunakan untuk membaca data internal.
-- Inheritance: `EasyLevel`, `MediumLevel`, dan `HardLevel` mewarisi `GameSession`.
-- Polymorphism: setiap kelas level melakukan overriding method `calculate_score()`.
+2. Inheritance: `EasyLevel`, `MediumLevel`, dan `HardLevel` mewarisi `GameSession`.
+3. Polymorphism: setiap kelas level melakukan overriding method `calculate_score()`.
 
